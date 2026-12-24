@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:55:08.481701+00:00",
+  "updated_at": "2026-12-24T03:58:37.609161+00:00",
   "source": "kakaku.com (価格.com) 格安SIM/キャンペーン比較ページ",
   "items": [
     {
@@ -11,8 +11,8 @@
     },
     {
       "carrier": "楽天モバイル",
-      "amount": "110円",
-      "note": "[新規]7,000円相当楽天ポイント還元(要エントリー)",
+      "amount": "13,000円相当",
+      "note": "[新規]13,000円相当楽天ポイント還元",
       "source_url": "https://kakaku.com/mobile_data/sim/mvno/37/campaign/",
       "status": "ok"
     },
